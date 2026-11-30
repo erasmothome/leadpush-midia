@@ -7,3 +7,13 @@
 - Sexta 27/11, 18h: Reel "Qual lado é o seu?" (sem funil x com funil, mensagens soltas virando cards em colunas). Trilha 124 bpm. Primeiro comentário: "Quantas mensagens você está recebendo hoje? Conta aqui."
 - Stories: quarta enquete (planilha, caderno ou sistema), quinta caixa de perguntas (maior dúvida sobre disparo), sexta link para o WhatsApp.
 - Formatos já usados: hook em frase curta e dourada, painel com tela real e anel dourado, passos numerados, comparação em duas metades, slides de checklist com numeral gigante. Variar na próxima semana.
+
+## Semana 2 (30/11/2026)
+- Aprovada por Erasmo em 30/11 e agendada no Buffer (3 posts, status scheduled, sem erro).
+- Quarta 02/12, 18h: Reel "Funil da Semana #2" (funis rápidos, modelos Meta com "/" e IA do sistema, tela real shot-ia anonimizada). Hook "Um toque. O funil começa." Fundo papel claro, zoom na tela com indicador de toque. 15,5s. Trilha calma 112 bpm, semente 23, Mi menor. Primeiro comentário: "Se um funil pudesse responder uma coisa por você hoje, qual seria? Escreve aqui."
+- Quinta 03/12, 18h: carrossel "5 mensagens pós Black Friday" (capa clara, 5 mensagens em balão, 3 cuidados, fechamento), 8 slides. Primeiro comentário: "Preço, "vou pensar" ou pagamento parado: o que mais apareceu na sua Black Friday? Conta aqui que eu respondo com uma sugestão."
+- Sexta 04/12, 18h: Reel calendário "21 dias para o Natal" (4 momentos de dezembro). 15,5s. Trilha de sinos 96 bpm, semente 41, Fá maior. Primeiro comentário: "O que você quer deixar pronto antes do Natal? Conta aqui que eu respondo."
+- Stories: quarta quiz (janela de 24 horas), quinta enquete (já retomou?), sexta contagem regressiva para o Natal e link do WhatsApp.
+- Formatos já usados nesta semana: zoom em tela com toque, balões de mensagem para copiar, calendário animado, numeral gigante de contagem. Variar na próxima.
+- Desempenho de 23 a 29/11: 144 visualizações, alcance 70, 19 curtidas, 2 comentários. Reel de sexta (15s) reteve melhor que o de quarta (25s).
+- Lembrete: a trava do nome do perfil vence em 07/12.
