@@ -26,4 +26,5 @@
 - Stories: quarta controle deslizante, quinta caixa de perguntas, sexta link do WhatsApp.
 - Formatos já usados nesta semana: colunas deslizantes com barra de progresso, abas de fichário, chat com teclado numérico. Variar na próxima.
 - Desempenho de 30/11 a 06/12: 4 posts, 125 visualizações, alcance 49, 12 curtidas, 1 comentário. Post sobre a live teve o maior alcance e tempo médio.
-- Em discussão: post extra na terça 08/12 anunciando apresentações da plataforma por reunião online durante a semana.
+- Extra aprovado: terça 08/12, 12h, Reel "Toda semana tem apresentação" (18s, trilha house 116 bpm, semente 91), agendado no Buffer. Primeiro comentário: "Reuniões às 16h. Quer participar? Toque no link da bio e escreva EU QUERO." Story com link no mesmo dia.
+- Informação para as próximas semanas: a LeadPush faz apresentação ao vivo da plataforma toda semana, reunião online de cerca de 30 minutos, às 16h (Brasília). O representante informa o dia e envia o link. O link da reunião não é publicado.
