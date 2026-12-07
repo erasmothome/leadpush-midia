@@ -17,3 +17,13 @@
 - Formatos já usados nesta semana: zoom em tela com toque, balões de mensagem para copiar, calendário animado, numeral gigante de contagem. Variar na próxima.
 - Desempenho de 23 a 29/11: 144 visualizações, alcance 70, 19 curtidas, 2 comentários. Reel de sexta (15s) reteve melhor que o de quarta (25s).
 - Lembrete: a trava do nome do perfil vence em 07/12.
+
+## Semana 3 (07/12/2026)
+- Aprovada por Erasmo em 07/12 e agendada no Buffer (3 posts, status scheduled, sem erro).
+- Quarta 09/12, 18h: Reel "Funil da Semana #3" (Kanban, 5 etapas em colunas deslizantes). Hook "Em que etapa está cada cliente?". 15,5s. Trilha calma 100 bpm, semente 57, Sol maior. Primeiro comentário: "Interesse, proposta ou pagamento: onde as suas conversas mais param? Escreve aqui que eu respondo com uma ideia."
+- Quinta 10/12, 18h: carrossel "4 grupos de contatos antes de 2027" (abas de fichário, quadro resumo), 7 slides. Primeiro comentário: "A, B, C ou D: qual grupo é o maior na sua base hoje? Responde com a letra."
+- Sexta 11/12, 18h: Reel "Digite 1, 2 ou 3" (menu de atendimento em chat com teclas). 15,5s. Trilha de marimba 108 bpm, semente 73, Lá menor. Primeiro comentário: "Qual seria a opção 1 do seu menu? Conta aqui que eu ajudo a montar as outras duas."
+- Stories: quarta controle deslizante, quinta caixa de perguntas, sexta link do WhatsApp.
+- Formatos já usados nesta semana: colunas deslizantes com barra de progresso, abas de fichário, chat com teclado numérico. Variar na próxima.
+- Desempenho de 30/11 a 06/12: 4 posts, 125 visualizações, alcance 49, 12 curtidas, 1 comentário. Post sobre a live teve o maior alcance e tempo médio.
+- Em discussão: post extra na terça 08/12 anunciando apresentações da plataforma por reunião online durante a semana.
