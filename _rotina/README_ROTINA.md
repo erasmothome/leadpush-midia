@@ -53,3 +53,12 @@ Cada semana entregar: arte de fundo, qual recurso do app colocar (enquete, caixa
 
 ## Outras alavancas semanais
 Responder comentários na primeira hora, 10 comentários substantivos por dia em perfis de empresários brasileiros, impulsionar no domingo a melhor peça (só Brasil, versão "Saiba mais"), post em colaboração com Diogo e Francis quando fizer sentido, Reels de teste só em peças que não serão fixadas.
+
+## Diretrizes novas (decisões de Erasmo em 10/12/2026)
+- Diversificar: cada semana mistura famílias de conteúdo (Lídia com emoção, corte de live, humor em chat, vaga extra para o Michel, tela real narrada). Não repetir o molde marinho com cartão final idêntico, nem a mesma trilha gerada. Preferir sons de mensagem, voz da Lídia com etiquetas de emoção ou áudio real.
+- Analisar retorno toda segunda (tempo médio, salvamentos, envios, comentários) e conectar a decisão do pacote ao que o número mostrou.
+- Lídia com emoção: paleta séria (dor), calma e confiante (explicar), animada (convite). Gerar no computador dele (ElevenLabs e Dreamina são bloqueados na nuvem). Rótulo de IA ligado.
+- Michel: Collab, identificação de publicidade visível, sem promessa de ganho, guia de uma página; Erasmo aprova antes.
+- Não subir para este repositório público vídeos ainda não publicados: subir só na hora de publicar, ou enviar direto ao Buffer.
+- Pacote é aprovado por Erasmo no canal "Pacote Semanal do Instagram Lead Push".
+- Conferir duplicidade em todo agendamento (Buffer e compartilhamentos automáticos).
