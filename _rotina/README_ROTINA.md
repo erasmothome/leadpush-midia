@@ -59,6 +59,6 @@ Responder comentários na primeira hora, 10 comentários substantivos por dia em
 - Analisar retorno toda segunda (tempo médio, salvamentos, envios, comentários) e conectar a decisão do pacote ao que o número mostrou.
 - Lídia com emoção: paleta séria (dor), calma e confiante (explicar), animada (convite). Gerar no computador dele (ElevenLabs e Dreamina são bloqueados na nuvem). Rótulo de IA ligado.
 - Michel: Collab, identificação de publicidade visível, sem promessa de ganho, guia de uma página; Erasmo aprova antes.
-- Não subir para este repositório público vídeos ainda não publicados: subir só na hora de publicar, ou enviar direto ao Buffer.
+- Não subir para este repositório público vídeos ainda não aprovados. Depois da aprovação, subir para agendar (o envio direto ao Buffer é bloqueado na nuvem).
 - Pacote é aprovado por Erasmo no canal "Pacote Semanal do Instagram Lead Push".
 - Conferir duplicidade em todo agendamento (Buffer e compartilhamentos automáticos).
