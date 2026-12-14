@@ -28,3 +28,14 @@
 - Desempenho de 30/11 a 06/12: 4 posts, 125 visualizações, alcance 49, 12 curtidas, 1 comentário. Post sobre a live teve o maior alcance e tempo médio.
 - Extra aprovado: terça 08/12, 12h, Reel "Toda semana tem apresentação" (18s, trilha house 116 bpm, semente 91), agendado no Buffer. Primeiro comentário: "Reuniões às 16h. Quer participar? Toque no link da bio e escreva EU QUERO." Story com link no mesmo dia.
 - Informação para as próximas semanas: a LeadPush faz apresentação ao vivo da plataforma toda semana, reunião online de cerca de 30 minutos, às 16h (Brasília). O representante informa o dia e envia o link. O link da reunião não é publicado.
+
+## Semana 4 (14/12/2026)
+- Aprovada por Erasmo em 14/12 e agendada no Buffer (Instagram, status scheduled, sem erro). Erasmo avisa se surgir ajuste por novidades na semana.
+- Terça 15/12, 18h: carrossel "Estamos em recesso" (placa de porta, 4 partes do aviso, 2 modelos), 8 slides. Antecipado porque a quinta já tinha o Reel de humor. Primeiro comentário: "O que falta no seu aviso hoje: datas, retorno, o que adiantar ou urgência? Responde aqui que eu ajudo a escrever."
+- Quarta 16/12, 18h: Reel "Funil da Semana #4" (5 peças do editor de fluxos, tela real com destaque). Hook "Seu atendimento cabe em 5 peças." 17s. Só sons de clique e nota, sem trilha. Primeiro comentário: "Das 5 peças, qual o seu atendimento mais precisa agora? Responde com o número."
+- Quinta 17/12, 18h: Reel de humor "A conversa que todo vendedor conhece" (chat, 21s), aprovado em 11/12. Primeiro comentário: "Qual cumprimento mais fica no vácuo por aí: bom dia, boa tarde ou boa noite? 😅"
+- Sexta 18/12, 18h: Reel "13º: três avisos" (tela de bloqueio com notificações). 15,5s. Sons de notificação e fundo suave. Primeiro comentário: "Até que dia dá para pedir com você e receber antes do Natal? Conta aqui."
+- Stories: terça enquete (já definiu o recesso?), quarta enquete (menu ou transferência), quinta controle deslizante, sexta link do WhatsApp.
+- Cópias no Facebook: não agendadas nesta semana (aguardando decisão de Erasmo).
+- Formatos já usados nesta semana: placa de porta em papel claro, zoom em componentes com montagem em peças, tela de bloqueio. Variar na próxima.
+- Desempenho de 07 a 13/12 (Instagram, 4 posts): alcance somado 54, 112 visualizações, 14 curtidas, 1 comentário, 0 envios e salvamentos.
